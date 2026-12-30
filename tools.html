@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费小工具 · 晓晓的作品集</title>
+<meta name="description" content="9 个免费自用小工具：提示词库、免费额度记账、媒体整理、字幕处理等，Python 标准库，下载即用">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    color: #f5f0ea;
+    background:
+      radial-gradient(ellipse 80% 40% at 15% 0%, rgba(255,183,165,.25), transparent 60%),
+      radial-gradient(ellipse 70% 40% at 90% 100%, rgba(165,190,255,.18), transparent 60%),
+      linear-gradient(160deg, #1d1a24 0%, #2a2233 55%, #1a1d2b 100%);
+    padding: 48px 20px 40px;
+  }
+  header { text-align: center; margin-bottom: 36px; }
+  .mark { font-size: 13px; letter-spacing: .45em; color: #e8b4a0; margin-bottom: 16px; }
+  h1 { font-size: clamp(30px, 6vw, 44px); font-weight: 700; letter-spacing: .06em; margin-bottom: 12px; }
+  .sub { font-size: 16px; color: #cfc6bd; line-height: 1.7; max-width: 640px; margin: 0 auto; }
+  .nav { text-align: center; margin-bottom: 36px; }
+  .nav a { color: #e8b4a0; text-decoration: none; font-size: 15px; border: 1px solid rgba(232,180,160,.45); border-radius: 999px; padding: 8px 20px; }
+  main { max-width: 860px; margin: 0 auto; }
+  section { margin-bottom: 40px; }
+  h2 { font-size: 22px; margin-bottom: 6px; }
+  .pack-sub { color: #b8aa9d; font-size: 14px; margin-bottom: 18px; }
+  .tool {
+    background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.09);
+    border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;
+  }
+  .tool .t { font-size: 17px; font-weight: 600; margin-bottom: 4px; }
+  .tool .d { font-size: 15px; color: #cfc6bd; line-height: 1.65; }
+  .dl { display: inline-block; margin-top: 8px; background: #e8b4a0; color: #2a2233; font-weight: 700;
+        text-decoration: none; border-radius: 999px; padding: 12px 28px; font-size: 16px; }
+  .note { max-width: 860px; margin: 0 auto; color: #b8aa9d; font-size: 14px; line-height: 1.8;
+          border-top: 1px solid rgba(255,255,255,.09); padding-top: 20px; }
+  footer { text-align: center; margin-top: 48px; font-size: 13px; color: #8f877f; letter-spacing: .12em; }
+</style>
+</head>
+<body>
+<header>
+  <div class="mark">FREE TOOLS</div>
+  <h1>免费小工具</h1>
+  <p class="sub">我自己在用的 9 个小工具，免费分享。玩 AI 生图生视频的应该用得上。<br>电脑装了 Python 3 就能跑，不用装其他东西，每个包里都有使用说明。</p>
+</header>
+<div class="nav"><a href="index.html">← 回作品集</a></div>
+<main>
+  <section>
+    <h2>第一包 · 4 个工具</h2>
+    <p class="pack-sub">提示词、额度、文件、字幕，日常最常用的四样。</p>
+    <div class="tool"><div class="t">提示词库</div><div class="d">生图、生视频的提示词存起来，按标签整理，想用的时候一搜就有，不用再翻聊天记录。</div></div>
+    <div class="tool"><div class="t">免费额度记账</div><div class="d">各平台每日免费额度、积分、到期日记在一处，哪个快过期一眼看清，不浪费。</div></div>
+    <div class="tool"><div class="t">媒体整理</div><div class="d">看图片/视频占多大地方、找重复文件、导出清单，只看不删，文件安全。</div></div>
+    <div class="tool"><div class="t">字幕清理</div><div class="d">清理 SRT 字幕格式、检查时间轴、合并相邻字幕，做视频配字幕的用得上。</div></div>
+    <a class="dl" href="downloads/tools-pack-1.zip" download>下载第一包（4 个工具）</a>
+  </section>
+  <section>
+    <h2>第二包 · 5 个工具</h2>
+    <p class="pack-sub">批量生成提示词、到期提醒、改名、备份、文稿整理。</p>
+    <div class="tool"><div class="t">提示词模板批量生成</div><div class="d">一份模板加一张变量表，一次生成几十条生图/生视频提示词，换场景、换风格不用一条条手改。</div></div>
+    <div class="tool"><div class="t">额度到期日历</div><div class="d">免费额度、积分到期日导出成日历文件，导入手机日历，到期前自动提醒，不再白白过期。</div></div>
+    <div class="tool"><div class="t">批量改名预览</div><div class="d">一堆图片视频按日期、序号批量改名，先预览对照表确认没问题再真改，不怕改乱。</div></div>
+    <div class="tool"><div class="t">备份校验清单</div><div class="d">给重要文件夹生成清单，以后一键核对文件有没有被改、丢失。</div></div>
+    <div class="tool"><div class="t">字幕转文稿</div><div class="d">SRT 字幕转成能连续读的纯文本，整理视频文案、做笔记方便。</div></div>
+    <a class="dl" href="downloads/tools-pack-2.zip" download>下载第二包（5 个工具）</a>
+  </section>
+  <p class="note">说明：这是命令行工具，要敲几行命令，包里每一步都写清楚了。懂点电脑的几分钟就能上手；纯小白可能需要慢慢看说明。工具只用 Python 标准库，不联网、不收集任何信息。免费使用，觉得好用分享给朋友就行。</p>
+</main>
+<footer>yzxx.cc.cd</footer>
+</body>
+</html>
